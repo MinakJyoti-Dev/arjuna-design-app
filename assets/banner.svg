@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Arjuna Design-App">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1020"/><stop offset="1" stop-color="#191C2B"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8B8BF5"/><stop offset="1" stop-color="#33D6C8"/></linearGradient>
+<radialGradient id="g1"><stop stop-color="#5B5BD6" stop-opacity=".55"/><stop offset="1" stop-color="#5B5BD6" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2"><stop stop-color="#00A3A3" stop-opacity=".4"/><stop offset="1" stop-color="#00A3A3" stop-opacity="0"/></radialGradient>
+<filter id="sh"><feDropShadow dx="0" dy="10" stdDeviation="18" flood-color="#000" flood-opacity=".35"/></filter>
+</defs>
+<style>
+.t{font-family:Inter,Segoe UI,system-ui,sans-serif;fill:#F2F3FA}
+.m{font-family:Inter,Segoe UI,system-ui,sans-serif;fill:#A2A7BE}
+</style>
+<rect width="1200" height="360" fill="url(#bg)"/>
+<circle cx="170" cy="60" r="220" fill="url(#g1)"/><circle cx="1050" cy="320" r="240" fill="url(#g2)"/>
+<g filter="url(#sh)">
+<rect x="58" y="52" width="560" height="256" rx="26" fill="#11131F" stroke="#2A2E42"/>
+</g>
+<text x="92" y="112" class="m" font-size="15" letter-spacing="3">MCP · DESIGN ENGINEERING</text>
+<text x="92" y="176" class="t" font-size="52" font-weight="700">Arjuna Design-App</text>
+<rect x="92" y="204" width="220" height="34" rx="17" fill="url(#ac)" opacity=".18"/>
+<text x="108" y="227" class="t" font-size="15" font-weight="600">18 ferramentas · 9 plataformas</text>
+<text x="92" y="282" class="m" font-size="17">Tokens, componentes, menus, gráficos, motion e acessibilidade.</text>
+<g transform="translate(690,52)" filter="url(#sh)">
+<rect width="452" height="256" rx="22" fill="#FFFFFF"/>
+<rect x="0" y="0" width="452" height="46" rx="22" fill="#F5F6FA"/>
+<circle cx="26" cy="23" r="6" fill="#E5484D"/><circle cx="48" cy="23" r="6" fill="#E8A200"/><circle cx="70" cy="23" r="6" fill="#18A957"/>
+<rect x="20" y="66" width="100" height="14" rx="7" fill="#E3E5EF"/><rect x="20" y="90" width="66" height="8" rx="4" fill="#62677F" opacity=".4"/>
+<rect x="20" y="116" width="128" height="70" rx="12" fill="#F5F6FA"/><rect x="164" y="116" width="128" height="70" rx="12" fill="#F5F6FA"/><rect x="308" y="116" width="124" height="70" rx="12" fill="#F5F6FA"/>
+<rect x="34" y="132" width="40" height="20" rx="6" fill="#5B5BD6"/><rect x="178" y="132" width="40" height="20" rx="6" fill="#00A3A3"/><rect x="322" y="132" width="40" height="20" rx="6" fill="#F5A524"/>
+<path d="M24 224 C80 190 120 212 172 180 S280 206 336 166 S420 178 432 152" fill="none" stroke="#5B5BD6" stroke-width="5" stroke-linecap="round"/>
+<path d="M24 236 C90 220 130 232 190 208 S300 224 360 198 S424 206 432 190" fill="none" stroke="#33D6C8" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+</g>
+</svg>

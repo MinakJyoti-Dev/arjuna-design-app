@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-label="Kanban com WIP e grades Bento">
+<defs><filter id="ks"><feDropShadow dx="0" dy="3" stdDeviation="7" flood-color="#151728" flood-opacity=".09"/></filter></defs>
+<style>
+.t{font:600 14px Inter,Segoe UI,system-ui,sans-serif;fill:#151728}.m{font:12px Inter,Segoe UI,system-ui,sans-serif;fill:#62677F}.s{font:11px Inter,Segoe UI,system-ui,sans-serif;fill:#62677F}
+</style>
+<rect width="1200" height="560" fill="#F5F6FA"/>
+<text x="40" y="50" class="t" font-size="24">Padrões de layout</text><text x="40" y="74" class="m">pattern_library + layout_blueprint</text>
+<text x="40" y="112" class="s">KANBAN · COLUNAS POR STATUS COM WIP</text>
+<g filter="url(#ks)"><rect x="40" y="126" width="720" height="394" rx="14" fill="#FFF"/></g>
+<g fill="#F5F6FA"><rect x="60" y="146" width="216" height="354" rx="10"/><rect x="288" y="146" width="216" height="354" rx="10"/><rect x="516" y="146" width="224" height="354" rx="10"/></g>
+<g class="t" font-size="12"><text x="76" y="172">Backlog</text><text x="304" y="172">Em andamento</text><text x="532" y="172">Concluído</text></g>
+<g class="s"><text x="216" y="172">12</text><text x="444" y="172">3/5</text><text x="682" y="172">8</text></g>
+<g fill="#FFF" stroke="#E3E5EF"><rect x="76" y="188" width="184" height="62" rx="9"/><rect x="76" y="260" width="184" height="62" rx="9"/><rect x="76" y="332" width="184" height="62" rx="9"/><rect x="304" y="188" width="184" height="62" rx="9"/><rect x="304" y="260" width="184" height="62" rx="9"/><rect x="532" y="188" width="192" height="62" rx="9"/><rect x="532" y="260" width="192" height="62" rx="9"/></g>
+<g class="s"><text x="90" y="212">Criar fluxo de onboarding</text><text x="90" y="234">#42 · Alta</text><text x="90" y="284">Ajustar tokens de cor</text><text x="90" y="306">#38 · Média</text><text x="90" y="356">Revisar dashboards</text><text x="90" y="378">#31 · Baixa</text><text x="318" y="212">Refatorar menus</text><text x="318" y="234">#45 · Alta</text><text x="318" y="284">Testar scroll virtual</text><text x="318" y="306">#44 · Média</text><text x="546" y="212">Corrigir contraste AA</text><text x="546" y="234">#29 · Concluído</text><text x="546" y="284">Chart.js → ECharts</text><text x="546" y="306">#27 · Concluído</text></g>
+<text x="800" y="112" class="s">BENTO GRID · RITMO 1×1 / 2×1 / 2×2</text>
+<g filter="url(#ks)"><rect x="800" y="126" width="360" height="394" rx="14" fill="#FFF"/></g>
+<rect x="820" y="146" width="204" height="176" rx="12" fill="#5B5BD6"/>
+<text x="840" y="184" fill="#FFF" font:700 20px Inter,sans-serif>Design system</text><text x="840" y="210" fill="#FFF" font:400 12px Inter,sans-serif>18 componentes prontos</text>
+<rect x="1036" y="146" width="104" height="80" rx="12" fill="#F5F6FA"/><rect x="1036" y="238" width="104" height="84" rx="12" fill="#00A3A3" opacity=".18"/>
+<rect x="820" y="334" width="104" height="166" rx="12" fill="#F5F6FA"/>
+<rect x="936" y="334" width="204" height="80" rx="12" fill="#F5A524" opacity=".18"/>
+<rect x="936" y="426" width="204" height="74" rx="12" fill="#191C2B"/>
+<text x="956" y="470" fill="#F2F3FA" font:600 13px Inter,sans-serif>Dark mode incluso</text>
+</svg>

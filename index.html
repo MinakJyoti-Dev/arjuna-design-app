@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arjuna Design-App — IA sênior de design de aplicativos</title>
+<meta name="description" content="18 ferramentas MCP para projetar, revisar e documentar interfaces em Windows, Linux, Android, iOS, macOS, Web, Electron e Flutter.">
+<style>
+:root{--bg:#0b1020;--panel:#11131f;--panel2:#191c2b;--line:#2a2e42;--text:#f2f3fa;--muted:#a2a7be;--a:#8b8bf5;--b:#33d6c8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 Inter,"Segoe UI",system-ui,sans-serif}
+a{color:var(--b);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1160px;margin:auto;padding:0 24px}
+header{padding:72px 0 28px;text-align:center}
+header img{width:100%;max-width:1000px;border-radius:24px;box-shadow:0 24px 70px #0008}
+.pill{display:inline-block;border:1px solid var(--line);background:#ffffff08;padding:6px 14px;border-radius:999px;margin:5px;color:var(--muted);font-size:13px}
+h1{font-size:clamp(32px,5vw,58px);line-height:1.08;margin:26px 0 8px;letter-spacing:-.02em}
+h2{font-size:28px;margin:56px 0 16px;letter-spacing:-.01em}
+p{color:var(--muted);max-width:780px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:22px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card h3{margin:0 0 6px;font-size:16px;color:var(--a)}
+.card p{margin:0;font-size:13px}
+code{background:#ffffff0f;padding:2px 6px;border-radius:6px;font-size:13px;color:#e6e7ff}
+pre{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;overflow:auto;font-size:13px}
+.gallery{display:grid;gap:22px;margin:20px 0}
+.gallery figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:14px}
+.gallery img{width:100%;border-radius:10px;display:block}
+figcaption{color:var(--muted);font-size:13px;padding:12px 6px 2px}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line)}th{color:var(--a)}
+footer{border-top:1px solid var(--line);margin-top:60px;padding:28px 0 60px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<img src="assets/banner.svg" alt="Arjuna Design-App">
+<h1>Arjuna Design-App</h1>
+<p>Um servidor MCP que dá à IA o repertório de um designer/engenheiro sênior: tokens, componentes, menus, gráficos, motion, acessibilidade e código pronto para nove plataformas.</p>
+<div><span class="pill">18 ferramentas</span><span class="pill">9 plataformas</span><span class="pill">18 componentes</span><span class="pill">6 paletas</span><span class="pill">9 padrões</span><span class="pill">WCAG 2.2 AA</span><span class="pill">MIT</span></div>
+</header>
+
+<h2>Comece em três passos</h2>
+<pre>git clone https://github.com/MinakJyoti-Dev/arjuna-design-app.git
+cd arjuna-design-app/mcp &amp;&amp; npm install
+cd .. &amp;&amp; node mcp/src/index.js</pre>
+<p>Registre o servidor stdio no seu cliente MCP e chame, por exemplo, <code>Use arjuna-design-app / design_tokens com palette aurora e mode both</code>.</p>
+
+<h2>O que cada ferramenta faz</h2>
+<div class="grid">
+<div class="card"><h3>tool_status</h3><p>Inventário e limites do servidor.</p></div>
+<div class="card"><h3>design_brief</h3><p>Arquitetura de informação, fluxos e telas.</p></div>
+<div class="card"><h3>design_tokens</h3><p>Cor 50–950, tipo, espaço, raio, sombra e motion em JSON/CSS/Tailwind.</p></div>
+<div class="card"><h3>contrast_check</h3><p>Contraste WCAG AA/AAA com número e sugestão.</p></div>
+<div class="card"><h3>platform_guide</h3><p>Regras de Fluent, Adwaita, Kirigami, Material 3, iOS, macOS, Web, Electron e Flutter.</p></div>
+<div class="card"><h3>component_spec</h3><p>18 componentes com estados, a11y, tokens e código.</p></div>
+<div class="card"><h3>menu_architecture</h3><p>Árvore de menus, atalhos, ARIA e código Electron/React.</p></div>
+<div class="card"><h3>scrollbar_spec</h3><p>Scrollbar suave, overlay, reduced motion e performance.</p></div>
+<div class="card"><h3>chart_spec</h3><p>Gráfico por intenção, config Chart.js/ECharts e acessibilidade.</p></div>
+<div class="card"><h3>layout_blueprint</h3><p>Wireframe ASCII, grid CSS e breakpoints.</p></div>
+<div class="card"><h3>motion_spec</h3><p>Curvas, durações, spring e micro-interações.</p></div>
+<div class="card"><h3>accessibility_audit</h3><p>Triagem WCAG 2.2 AA com severidade e correção.</p></div>
+<div class="card"><h3>design_review</h3><p>Revisão Nielsen com nota e ações.</p></div>
+<div class="card"><h3>pattern_library</h3><p>9 padrões: dashboard, settings, master-detail, wizard, onboarding, bento, kanban, editor, media.</p></div>
+<div class="card"><h3>trend_radar</h3><p>Curadoria de tendências até 2026.</p></div>
+<div class="card"><h3>code_recipe</h3><p>Receita por framework com checklist de acessibilidade.</p></div>
+<div class="card"><h3>web_design_lookup</h3><p>Consulta HTTPS a fontes oficiais com allowlist.</p></div>
+<div class="card"><h3>export_design_system</h3><p>Grava tokens.json, tokens.css, components.md e README.</p></div>
+</div>
+
+<h2>Visualizações possíveis</h2>
+<div class="gallery">
+<figure><img src="assets/dashboard.svg" alt="Dashboard claro"><figcaption>Dashboard claro — tokens, cards, gráfico de tendência e tabela.</figcaption></figure>
+<figure><img src="assets/dashboard-dark.svg" alt="Dashboard escuro"><figcaption>Mesmo sistema em tema escuro, com escala recalculada.</figcaption></figure>
+<figure><img src="assets/menu-sidebar.svg" alt="Sidebar e command palette"><figcaption>Sidebar colapsável, menus com atalhos e command palette.</figcaption></figure>
+<figure><img src="assets/charts.svg" alt="Gráficos"><figcaption>Barras, linha, donut e dispersão escolhidos pela intenção.</figcaption></figure>
+<figure><img src="assets/scrollbar.svg" alt="Scrollbar"><figcaption>Scrollbar overlay, suave e acessível.</figcaption></figure>
+<figure><img src="assets/mobile-material.svg" alt="Mobile"><figcaption>Material 3 no Android e HIG no iOS.</figcaption></figure>
+<figure><img src="assets/tokens.svg" alt="Tokens"><figcaption>Escala de cores e tipografia exportada como contrato de design.</figcaption></figure>
+<figure><img src="assets/kanban.svg" alt="Kanban e bento"><figcaption>Kanban com WIP e bento grid.</figcaption></figure>
+</div>
+
+<h2>Documentação</h2>
+<table><tr><th>Arquivo</th><th>Conteúdo</th></tr>
+<tr><td><a href="docs/FERRAMENTAS.md">FERRAMENTAS.md</a></td><td>Parâmetros, exemplos e saídas das 18 ferramentas.</td></tr>
+<tr><td><a href="docs/VISUAIS.md">VISUAIS.md</a></td><td>Galeria explicada, com a ferramenta por trás de cada decisão.</td></tr>
+<tr><td><a href="README.md">README.md</a></td><td>Instalação, fluxo recomendado e segurança.</td></tr></table>
+
+<footer>Arjuna Design-App · MCP stdio · licença MIT · conteúdo externo é tratado como dado não-confiável.</footer>
+</div>
+</body>
+</html>

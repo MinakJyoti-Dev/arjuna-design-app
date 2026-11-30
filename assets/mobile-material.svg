@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img" aria-label="Apps mobile em Material 3 e iOS">
+<defs><filter id="mf"><feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#151728" flood-opacity=".18"/></filter><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6750A4"/><stop offset="1" stop-color="#FEF7FF"/></linearGradient></defs>
+<style>
+.t{font:600 14px Inter,Segoe UI,system-ui,sans-serif;fill:#151728}.m{font:12px Inter,Segoe UI,system-ui,sans-serif;fill:#62677F}.s{font:11px Inter,Segoe UI,system-ui,sans-serif;fill:#62677F}
+</style>
+<rect width="1200" height="640" fill="#F5F6FA"/>
+<text x="40" y="56" class="t" font-size="24">Material 3 e iOS, na plataforma certa</text><text x="40" y="80" class="m">navigation, touch target, safe area e componentes nativos</text>
+<g filter="url(#mf)"><rect x="180" y="112" width="312" height="470" rx="38" fill="#FFF"/><rect x="708" y="112" width="312" height="470" rx="38" fill="#FFF"/></g>
+<rect x="180" y="112" width="312" height="470" rx="38" fill="none" stroke="#E3E5EF" stroke-width="2"/>
+<rect x="708" y="112" width="312" height="470" rx="38" fill="none" stroke="#E3E5EF" stroke-width="2"/>
+<rect x="236" y="124" width="200" height="18" rx="9" fill="#151728"/>
+<rect x="764" y="124" width="200" height="18" rx="9" fill="#151728"/>
+<text x="206" y="176" class="t" font-size="20">Início</text><rect x="206" y="190" width="120" height="10" rx="5" fill="#E3E5EF"/>
+<rect x="206" y="222" width="260" height="96" rx="20" fill="url(#mg)"/>
+<text x="226" y="258" fill="#FFF" font:700 16px Inter,sans-serif>R$ 4.280,00</text><text x="226" y="282" fill="#FFF" font:400 12px Inter,sans-serif>Saldo disponível</text>
+<rect x="206" y="338" width="260" height="14" rx="7" fill="#E3E5EF"/><rect x="206" y="366" width="220" height="14" rx="7" fill="#E3E5EF"/><rect x="206" y="394" width="240" height="14" rx="7" fill="#E3E5EF"/>
+<rect x="206" y="430" width="260" height="48" rx="24" fill="#6750A4"/><text x="290" y="460" fill="#FFF" font:600 14px Inter,sans-serif>Nova transferência</text>
+<rect x="196" y="510" width="280" height="56" rx="16" fill="#F3EDF7"/>
+<g fill="#6750A4"><circle cx="236" cy="538" r="10"/><circle cx="336" cy="538" r="10" opacity=".5"/><circle cx="436" cy="538" r="10" opacity=".5"/></g>
+<g class="s"><text x="228" y="562">Início</text><text x="322" y="562">Cartões</text><text x="418" y="562">Perfil</text></g>
+<text x="734" y="176" class="t" font-size="30">Carteira</text>
+<rect x="734" y="196" width="260" height="108" rx="18" fill="#F2F2F7"/>
+<text x="754" y="224" class="m">Saldo</text><text x="754" y="266" class="t" font-size="26">R$ 2.940,50</text>
+<rect x="734" y="324" width="260" height="52" rx="14" fill="#F2F2F7"/><rect x="734" y="388" width="260" height="52" rx="14" fill="#F2F2F7"/><rect x="734" y="452" width="260" height="52" rx="14" fill="#F2F2F7"/>
+<g fill="#0A84FF"><circle cx="758" cy="350" r="10"/><circle cx="758" cy="414" r="10"/><circle cx="758" cy="478" r="10"/></g>
+<rect x="734" y="524" width="260" height="44" rx="12" fill="#0A84FF"/><text x="820" y="552" fill="#FFF" font:600 14px Inter,sans-serif>Adicionar</text>
+<g class="s"><text x="180" y="618">Android · Material 3 · 48dp · NavigationBar + FAB</text><text x="708" y="618">iOS · HIG · 44pt · Large Title + sheet</text></g>
+</svg>

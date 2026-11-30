@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img" aria-label="Sidebar colapsável, barra de menus e command palette">
+<defs><filter id="ms"><feDropShadow dx="0" dy="6" stdDeviation="14" flood-color="#151728" flood-opacity=".16"/></filter><linearGradient id="pa" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5B5BD6"/><stop offset="1" stop-color="#00A3A3"/></linearGradient></defs>
+<style>
+.t{font:600 14px Inter,Segoe UI,system-ui,sans-serif;fill:#151728}.m{font:12px Inter,Segoe UI,system-ui,sans-serif;fill:#62677F}.s{font:11px Inter,Segoe UI,system-ui,sans-serif;fill:#62677F}
+</style>
+<rect width="1200" height="640" fill="#F5F6FA"/>
+<rect x="40" y="40" width="1120" height="560" rx="18" fill="#FFF" stroke="#E3E5EF" filter="url(#ms)"/>
+<rect x="40" y="40" width="1120" height="48" rx="18" fill="#F5F6FA"/>
+<path d="M40 88h1120" stroke="#E3E5EF"/>
+<g class="m" font-size="12"><text x="64" y="69">Arquivo</text><text x="128" y="69">Editar</text><text x="190" y="69">Exibir</text><text x="254" y="69">Ajuda</text></g>
+<rect x="40" y="88" width="240" height="512" fill="#FFF"/><path d="M280 88v512" stroke="#E3E5EF"/>
+<rect x="56" y="108" width="208" height="36" rx="9" fill="#5B5BD6" opacity=".12"/><circle cx="76" cy="126" r="5" fill="#5B5BD6"/><text x="90" y="131" class="t" fill="#5B5BD6">Painel</text>
+<g class="m"><circle cx="76" cy="170" r="5" fill="#62677F"/><text x="90" y="175">Projetos</text><circle cx="76" cy="210" r="5" fill="#62677F"/><text x="90" y="215">Equipe</text><circle cx="76" cy="250" r="5" fill="#62677F"/><text x="90" y="255">Relatórios</text></g>
+<path d="M56 288h208" stroke="#E3E5EF"/><text x="58" y="310" class="s">FERRAMENTAS</text>
+<g class="m"><circle cx="76" cy="340" r="5" fill="#62677F"/><text x="90" y="345">Importar</text><circle cx="76" cy="380" r="5" fill="#62677F"/><text x="90" y="385">Exportar</text></g>
+<rect x="56" y="548" width="208" height="36" rx="9" fill="#F5F6FA"/><circle cx="76" cy="566" r="10" fill="#5B5BD6" opacity=".25"/><text x="96" y="571" class="s">Ana · Configurações</text>
+<g opacity=".55"><rect x="304" y="112" width="180" height="14" rx="7" fill="#E3E5EF"/><rect x="304" y="142" width="470" height="12" rx="6" fill="#E3E5EF"/><rect x="304" y="166" width="420" height="12" rx="6" fill="#E3E5EF"/><rect x="304" y="190" width="500" height="12" rx="6" fill="#E3E5EF"/></g>
+<g opacity=".45"><rect x="304" y="238" width="168" height="120" rx="12" fill="#E3E5EF"/><rect x="488" y="238" width="168" height="120" rx="12" fill="#E3E5EF"/><rect x="672" y="238" width="168" height="120" rx="12" fill="#E3E5EF"/><rect x="856" y="238" width="260" height="120" rx="12" fill="#E3E5EF"/></g>
+<g filter="url(#ms)"><rect x="320" y="404" width="560" height="172" rx="16" fill="#FFF" stroke="#2A2E42" stroke-opacity=".2"/></g>
+<rect x="320" y="404" width="560" height="172" rx="16" fill="none" stroke="url(#pa)" stroke-width="2"/>
+<circle cx="350" cy="436" r="8" fill="none" stroke="#5B5BD6" stroke-width="2"/><path d="M356 442l7 7" stroke="#5B5BD6" stroke-width="2"/>
+<text x="370" y="442" class="t">Buscar comandos, arquivos e ações...</text>
+<text x="838" y="442" class="s">esc</text>
+<path d="M336 460h528" stroke="#E3E5EF"/>
+<text x="340" y="484" class="s">RECENTES</text>
+<rect x="336" y="494" width="528" height="32" rx="8" fill="#F5F6FA"/><rect x="344" y="504" width="14" height="14" rx="4" fill="#5B5BD6"/><text x="368" y="515" class="t" font-size="12">Novo projeto</text><text x="826" y="515" class="s">Ctrl+N</text>
+<text x="368" y="552" class="t" font-size="12">Abrir configurações</text><text x="826" y="552" class="s">Ctrl+,</text>
+<g transform="translate(1010,400)"><rect width="112" height="30" rx="15" fill="#11131F"/><text x="16" y="20" fill="#F2F3FA" font:600 12px Inter,sans-serif">Ctrl + K</text></g>
+</svg>

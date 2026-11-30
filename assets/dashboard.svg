@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img" aria-label="Dashboard claro com KPIs, gráfico de tendência e tabela">
+<defs><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5B5BD6" stop-opacity=".28"/><stop offset="1" stop-color="#5B5BD6" stop-opacity="0"/></linearGradient><filter id="s"><feDropShadow dx="0" dy="2" stdDeviation="6" flood-color="#151728" flood-opacity=".08"/></filter></defs>
+<style>
+.t{font:600 14px Inter,Segoe UI,system-ui,sans-serif;fill:#151728}.m{font:12px Inter,Segoe UI,system-ui,sans-serif;fill:#62677F}.n{font:700 24px Inter,Segoe UI,system-ui,sans-serif;fill:#151728}
+</style>
+<rect width="1200" height="640" fill="#F5F6FA"/>
+<rect width="216" height="640" fill="#FFFFFF"/>
+<rect x="0" y="0" width="216" height="640" fill="none" stroke="#E3E5EF"/>
+<rect x="22" y="24" width="34" height="34" rx="10" fill="#5B5BD6"/><text x="32" y="47" fill="#fff" font:700 18px Inter,sans-serif>A</text>
+<text x="66" y="46" class="t" font-size="16">Arjuna</text>
+<rect x="16" y="86" width="184" height="40" rx="10" fill="#5B5BD6" opacity=".12"/><circle cx="36" cy="106" r="6" fill="#5B5BD6"/><text x="52" y="111" class="t" fill="#5B5BD6">Visão geral</text>
+<g class="m"><circle cx="36" cy="154" r="6" fill="#62677F"/><text x="52" y="159">Pedidos</text><circle cx="36" cy="198" r="6" fill="#62677F"/><text x="52" y="203">Clientes</text><circle cx="36" cy="242" r="6" fill="#62677F"/><text x="52" y="247">Relatórios</text><circle cx="36" cy="286" r="6" fill="#62677F"/><text x="52" y="291">Configurações</text></g>
+<rect x="216" y="0" width="984" height="64" fill="#FFFFFF"/><path d="M216 64h984" stroke="#E3E5EF"/>
+<text x="248" y="39" class="t" font-size="18">Visão geral</text>
+<rect x="880" y="16" width="160" height="32" rx="8" fill="#F5F6FA" stroke="#E3E5EF"/><text x="896" y="37" class="m">Buscar  ⌘K</text>
+<circle cx="1080" cy="32" r="16" fill="#5B5BD6" opacity=".2"/><text x="1073" y="38" class="t" fill="#5B5BD6">MV</text>
+<g filter="url(#s)">
+<rect x="248" y="88" width="220" height="112" rx="14" fill="#FFF"/><rect x="484" y="88" width="220" height="112" rx="14" fill="#FFF"/><rect x="720" y="88" width="220" height="112" rx="14" fill="#FFF"/><rect x="956" y="88" width="212" height="112" rx="14" fill="#FFF"/>
+</g>
+<text x="268" y="116" class="m">Receita (30d)</text><text x="268" y="160" class="n">R$ 84.2k</text><text x="268" y="182" fill="#18A957" font:600 12px Inter,sans-serif>↑ 12,4%</text>
+<text x="504" y="116" class="m">Pedidos</text><text x="504" y="160" class="n">1.284</text><text x="504" y="182" fill="#18A957" font:600 12px Inter,sans-serif>↑ 8,1%</text>
+<text x="740" y="116" class="m">Ticket médio</text><text x="740" y="160" class="n">R$ 65,60</text><text x="740" y="182" fill="#E5484D" font:600 12px Inter,sans-serif>↓ 1,2%</text>
+<text x="976" y="116" class="m">Satisfação</text><text x="976" y="160" class="n">94,8%</text><text x="976" y="182" fill="#18A957" font:600 12px Inter,sans-serif>↑ 2,0%</text>
+<g filter="url(#s)"><rect x="248" y="220" width="580" height="240" rx="14" fill="#FFF"/></g>
+<text x="272" y="250" class="t">Receita ao longo do tempo</text><text x="272" y="270" class="m">Jan – Abr · valores em milhares</text>
+<g stroke="#E3E5EF"><path d="M272 306h532"/><path d="M272 350h532"/><path d="M272 394h532"/><path d="M272 438h532"/></g>
+<path d="M280 420 C340 400 380 410 440 372 S560 392 620 336 S730 360 800 300" fill="none" stroke="#5B5BD6" stroke-width="4" stroke-linecap="round"/>
+<path d="M280 420 C340 400 380 410 440 372 S560 392 620 336 S730 360 800 300 L800 438 L280 438Z" fill="url(#area)"/>
+<path d="M280 432 C350 424 400 420 460 408 S580 412 640 392 S750 396 800 370" fill="none" stroke="#00A3A3" stroke-width="3" stroke-linecap="round" opacity=".85"/>
+<g class="m" font-size="11"><text x="272" y="456">Jan</text><text x="398" y="456">Fev</text><text x="524" y="456">Mar</text><text x="650" y="456">Abr</text><text x="776" y="456">Mai</text></g>
+<g filter="url(#s)"><rect x="844" y="220" width="324" height="240" rx="14" fill="#FFF"/></g>
+<text x="868" y="250" class="t">Composição</text>
+<g transform="translate(1006,352)">
+<circle r="66" fill="none" stroke="#5B5BD6" stroke-width="24" stroke-dasharray="230 415" transform="rotate(-90)"/>
+<circle r="66" fill="none" stroke="#00A3A3" stroke-width="24" stroke-dasharray="130 415" stroke-dashoffset="-230" transform="rotate(-90)"/>
+<circle r="66" fill="none" stroke="#F5A524" stroke-width="24" stroke-dasharray="55 415" stroke-dashoffset="-360" transform="rotate(-90)"/>
+<text x="-18" y="6" class="n" font-size="22">100%</text>
+</g>
+<g class="m" font-size="11"><rect x="868" y="430" width="10" height="10" rx="3" fill="#5B5BD6"/><text x="884" y="439">Produto</text><rect x="956" y="430" width="10" height="10" rx="3" fill="#00A3A3"/><text x="972" y="439">Serviço</text><rect x="1050" y="430" width="10" height="10" rx="3" fill="#F5A524"/><text x="1066" y="439">Outros</text></g>
+<g filter="url(#s)"><rect x="248" y="476" width="920" height="136" rx="14" fill="#FFF"/></g>
+<text x="272" y="504" class="t">Atividades recentes</text>
+<rect x="272" y="518" width="872" height="24" fill="#F5F6FA"/><text x="284" y="534" class="m">Pedido</text><text x="560" y="534" class="m">Cliente</text><text x="900" y="534" class="m">Status</text>
+<g class="m" font-size="11"><text x="284" y="564">#1042 · equipamento</text><text x="560" y="564">Marina S.</text><rect x="900" y="553" width="70" height="18" rx="9" fill="#18A957" opacity=".15"/><text x="910" y="566" fill="#18A957">Concluído</text>
+<text x="284" y="592">#1041 · consultoria</text><text x="560" y="592">João P.</text><rect x="900" y="581" width="70" height="18" rx="9" fill="#E8A200" opacity=".15"/><text x="910" y="594" fill="#E8A200">Em curso</text></g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role="img" aria-label="Comparação entre scrollbar comum e scrollbar moderna">
+<defs><filter id="sb"><feDropShadow dx="0" dy="3" stdDeviation="8" flood-color="#151728" flood-opacity=".1"/></filter><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#000" stop-opacity="0"/><stop offset=".5" stop-color="#000" stop-opacity=".12"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs>
+<style>
+.t{font:600 14px Inter,Segoe UI,system-ui,sans-serif;fill:#151728}.m{font:12px Inter,Segoe UI,system-ui,sans-serif;fill:#62677F}.s{font:11px Inter,Segoe UI,system-ui,sans-serif;fill:#62677F}
+</style>
+<rect width="1200" height="440" fill="#F5F6FA"/>
+<text x="40" y="50" class="t" font-size="24">Scrollbar suave e moderna</text><text x="40" y="74" class="m">thumb proporcional · overlay · reduced motion · virtualização</text>
+<g filter="url(#sb)"><rect x="40" y="104" width="540" height="280" rx="14" fill="#FFF"/><rect x="620" y="104" width="540" height="280" rx="14" fill="#FFF"/></g>
+<text x="64" y="136" class="s">COMUM</text><text x="644" y="136" class="s">ESPECIFICADA PELO scrollbar_spec</text>
+<g fill="#E3E5EF"><rect x="80" y="156" width="440" height="14" rx="0"/><rect x="80" y="186" width="360" height="14" rx="0"/><rect x="80" y="216" width="410" height="14" rx="0"/><rect x="80" y="246" width="300" height="14" rx="0"/><rect x="80" y="276" width="420" height="14" rx="0"/><rect x="80" y="306" width="350" height="14" rx="0"/></g>
+<rect x="548" y="156" width="16" height="110" rx="0" fill="#9AA0B5"/>
+<g fill="#E3E5EF"><rect x="660" y="156" width="440" height="14" rx="7"/><rect x="660" y="186" width="360" height="14" rx="7"/><rect x="660" y="216" width="410" height="14" rx="7"/><rect x="660" y="246" width="300" height="14" rx="7"/><rect x="660" y="276" width="420" height="14" rx="7"/><rect x="660" y="306" width="350" height="14" rx="7"/></g>
+<rect x="1112" y="150" width="10" height="120" rx="5" fill="#5B5BD6" opacity=".55"/>
+<rect x="1114" y="280" width="6" height="60" rx="3" fill="url(#fade)"/>
+<g class="s"><text x="64" y="360">barra rígida, cantos retos, rolagem travada</text><text x="644" y="360">10px, raiz 999px, fade no overlay, scroll-behavior: smooth</text></g>
+<g class="s"><text x="64" y="384">sem feedback de teclado</text><text x="644" y="384">PageUp/PageDown/Home/End e alvo de clique ≥ 8px</text></g>
+</svg>

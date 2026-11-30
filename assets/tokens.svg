@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img" aria-label="Escala de tokens de cor e tipografia">
+<defs><filter id="ts"><feDropShadow dx="0" dy="3" stdDeviation="8" flood-color="#151728" flood-opacity=".09"/></filter></defs>
+<style>
+.t{font:600 14px Inter,Segoe UI,system-ui,sans-serif;fill:#151728}.m{font:12px Inter,Segoe UI,system-ui,sans-serif;fill:#62677F}.s{font:11px Inter,Segoe UI,system-ui,sans-serif;fill:#62677F}
+</style>
+<rect width="1200" height="640" fill="#F5F6FA"/>
+<text x="40" y="56" class="t" font-size="24">Tokens: um contrato, dois temas</text><text x="40" y="80" class="m">design_tokens gera escala, semântica, CSS e Tailwind</text>
+<g filter="url(#ts)"><rect x="40" y="110" width="720" height="230" rx="14" fill="#FFF"/><rect x="796" y="110" width="364" height="230" rx="14" fill="#FFF"/><rect x="40" y="368" width="1120" height="232" rx="14" fill="#FFF"/></g>
+<text x="64" y="142" class="t">Primária · escala 50 → 950</text>
+<g>
+<rect x="64" y="162" width="64" height="64" rx="10" fill="#EEEEFC"/><rect x="136" y="162" width="64" height="64" rx="10" fill="#DADAF8"/><rect x="208" y="162" width="64" height="64" rx="10" fill="#B4B4F0"/><rect x="280" y="162" width="64" height="64" rx="10" fill="#8E8EE8"/><rect x="352" y="162" width="64" height="64" rx="10" fill="#6D6DE0"/><rect x="424" y="162" width="64" height="64" rx="10" fill="#5B5BD6"/><rect x="496" y="162" width="64" height="64" rx="10" fill="#4A4AB8"/><rect x="568" y="162" width="64" height="64" rx="10" fill="#3B3B94"/><rect x="640" y="162" width="64" height="64" rx="10" fill="#2C2C70"/><rect x="712" y="162" width="20" height="64" rx="6" fill="#1E1E50"/>
+</g>
+<g class="s" fill="#62677F"><text x="70" y="242">50</text><text x="142" y="242">100</text><text x="214" y="242">200</text><text x="286" y="242">300</text><text x="358" y="242">400</text><text x="430" y="242">500</text><text x="502" y="242">600</text><text x="574" y="242">700</text><text x="646" y="242">800</text><text x="710" y="242">950</text></g>
+<text x="64" y="286" class="m">Semântica</text>
+<g><rect x="64" y="298" width="84" height="28" rx="8" fill="#18A957"/><text x="76" y="316" fill="#FFF" font:600 11px Inter,sans-serif>Success</text><rect x="156" y="298" width="84" height="28" rx="8" fill="#E8A200"/><text x="168" y="316" fill="#FFF" font:600 11px Inter,sans-serif>Warning</text><rect x="248" y="298" width="84" height="28" rx="8" fill="#E5484D"/><text x="262" y="316" fill="#FFF" font:600 11px Inter,sans-serif>Danger</text><rect x="340" y="298" width="84" height="28" rx="8" fill="#00A3A3"/><text x="354" y="316" fill="#FFF" font:600 11px Inter,sans-serif>Accent</text></g>
+<text x="820" y="142" class="t">Tipografia</text>
+<text x="820" y="192" class="t" font-size="40" font-weight="700">Display 40</text>
+<text x="820" y="232" class="t" font-size="28" font-weight="650">H1 28</text>
+<text x="820" y="264" class="t" font-size="22" font-weight="600">H2 22</text>
+<text x="820" y="292" class="m" font-size="15">Body 15 · line-height 1.55</text>
+<text x="820" y="318" class="s" font-size="12">Caption 12 · uppercase</text>
+<text x="64" y="402" class="t">Radíus, espaçamento, elevação e motion</text>
+<g class="s" fill="#62677F"><text x="64" y="442">raio</text><text x="64" y="506">espaço</text><text x="64" y="570">sombra</text><text x="64" y="610">motion</text></g>
+<rect x="120" y="426" width="60" height="30" rx="6" fill="#E3E5EF"/><rect x="196" y="426" width="60" height="30" rx="12" fill="#E3E5EF"/><rect x="272" y="426" width="60" height="30" rx="15" fill="#E3E5EF"/>
+<rect x="120" y="490" width="24" height="24" rx="6" fill="#5B5BD6" opacity=".2"/><rect x="154" y="490" width="40" height="24" rx="6" fill="#5B5BD6" opacity=".3"/><rect x="204" y="490" width="64" height="24" rx="6" fill="#5B5BD6" opacity=".45"/><rect x="278" y="490" width="96" height="24" rx="6" fill="#5B5BD6" opacity=".6"/>
+<g fill="#FFF" stroke="#E3E5EF"><rect x="120" y="548" width="120" height="44" rx="10"/><rect x="264" y="548" width="120" height="44" rx="10"/><rect x="408" y="548" width="120" height="44" rx="10"/></g>
+<g class="s" fill="#62677F"><text x="146" y="575">elev. 1</text><text x="290" y="575">elev. 2</text><text x="434" y="575">elev. 3</text><text x="566" y="575">120ms · 220ms · 400ms · spring(420, 28)</text></g>
+</svg>

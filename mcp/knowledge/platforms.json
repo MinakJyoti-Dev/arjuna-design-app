@@ -1,0 +1,101 @@
+{
+  "windows": {
+    "name": "Windows 11 / Fluent 2",
+    "principles": ["Fluent: color, light, depth, motion, material, scale", "Content-first, hierarchy clara", "Consistência com WinUI 3 e Mica/Acrylic"],
+    "navigation": ["NavigationView (sidebar) para apps amplas", "TabView para documentos", "CommandBar no topo", "MenuBar nativo quando aplicável"],
+    "controls": ["WinUI 3: Button, SplitButton, ToggleSwitch, NumberBox, InfoBar", "Fluent icons (Segoe Fluent Icons)", "Dialogs com ContentDialog"],
+    "scroll": ["ScrollViewer com virtualization (ItemsRepeater)", "Smooth scrolling opcional; respetar prefers-reduced-motion", "Scrollbars overlay discretos"],
+    "density": ["Compact vs comfortable; 32/40/48 px de altura de controle"],
+    "tokens": {"accent": "#0067C0", "surface": "#F3F3F3", "radius": 8, "font": "Segoe UI Variable"},
+    "pitfalls": ["Não imitar Chrome/OS X em app Windows", "Evitar janelas modais excessivas", "Cuidado com DPI scaling"],
+    "references": ["https://fluent2.microsoft.design", "https://learn.microsoft.com/windows/apps/design/"]
+  },
+  "linux-gnome": {
+    "name": "Linux / GNOME / Adwaita",
+    "principles": ["Adwaita: clean, focus, legibility", "Respeitar GNOME HIG", "GTK4/libadwaita widgets"],
+    "navigation": ["HeaderBar com menu de hambúrguer quando necessário", "Flap/NavigationView para sidebar", "ViewSwitcher para views"],
+    "controls": ["GtkButton, GtkCheckButton, GtkScale, AdwComboRow", "AdwDialog em vez de janela modal", "AdwToast para feedback"],
+    "scroll": ["GtkScrolledWindow com kinetic scrolling", "Overlay scrollbars por padrão"],
+    "density": ["Espaçamento 6/12/18/24 px (multiple de 6)", "Row height 44-48 px"],
+    "tokens": {"accent": "#3584E4", "surface": "#F6F5F4", "radius": 12, "font": "Adwaita Sans"},
+    "pitfalls": ["Não duplicar title bar do sistema", "Evitar botões OK/Cancel em cada diálogo", "Não usar cores de marca em widgets críticos"],
+    "references": ["https://developer.gnome.org/hig/", "https://gnome.pages.gitlab.gnome.org/libadwaita/"]
+  },
+  "linux-kde": {
+    "name": "Linux / KDE Plasma / Kirigami",
+    "principles": ["KDE HIG: consistência, configuração poderosa sem ruído", "Kirigami para convergência desktop/mobile"],
+    "navigation": ["Kirigami.ApplicationWindow + GlobalDrawer", "PageStack para navegação", "ContextualActions no header"],
+    "controls": ["Kirigami Action, Button, TextField, FormLayout", "KNotify para notificações"],
+    "scroll": ["QML Flickable/ListView com bounds movendo", "ScrollBar estilizada pelo tema"],
+    "density": ["Densidade adaptativa por Kirigami.Units.gridUnit"],
+    "tokens": {"accent": "#3DAEE9", "surface": "#232629", "radius": 6, "font": "Noto Sans"},
+    "pitfalls": ["Evitar hierarquia de menus profunda", "Respeitar temas do sistema"],
+    "references": ["https://develop.kde.org/hig/", "https://api.kde.org/frameworks/kirigami/html/"]
+  },
+  "android": {
+    "name": "Android / Material 3 (Material You)",
+    "principles": ["Material 3: personalização, dynamic color, tone", "M3 expressive: shapes, typography, motion", "Adaptive layouts (phone/tablet/foldable)"],
+    "navigation": ["NavigationBar (bottom) 3-5 destinos", "NavigationRail em tabletas", "ModalNavigationDrawer quando >5", "Predictive back"],
+    "controls": ["Material 3: Button, FilledTonalButton, FilterChip, SegmentedButton", "BottomSheet, DatePicker, SearchBar", "FAB apenas para ação principal"],
+    "scroll": ["LazyColumn/LazyRow com composição; nested scroll", "Indicator de scrollbar apenas em listas longas", "Respeitar reduced motion"],
+    "density": ["Touch target mínimo 48dp", "Spacing 4/8/16/24dp"],
+    "tokens": {"accent": "#6750A4", "surface": "#FEF7FF", "radius": 16, "font": "Roboto / Google Sans"},
+    "pitfalls": ["Não usar bottom nav com mais de 5 itens", "Evitar back button customizado", "Não ignorar safe areas / cutouts"],
+    "references": ["https://m3.material.io/", "https://developer.android.com/design"]
+  },
+  "ios": {
+    "name": "iOS / Human Interface Guidelines",
+    "principles": ["Clareza, deferência ao conteúdo, consistência", "Safe areas, gestos e retroalimentação"],
+    "navigation": ["TabBar até 5 abas", "NavigationStack com Large Title", "Modal sheets com detents"],
+    "controls": ["SwiftUI Button, Toggle, Picker, Menu, Swift Charts", "SF Symbols", "List/Form com inset grouping"],
+    "scroll": ["ScrollView com sticky headers", "ScrollEdgeEffect", "Respeitar Reduce Motion"],
+    "density": ["Touch target 44pt", "Spacing 8/16/20pt"],
+    "tokens": {"accent": "#0A84FF", "surface": "#F2F2F7", "radius": 14, "font": "SF Pro"},
+    "pitfalls": ["Não reinventar gestos do sistema", "Evitar teclado customizado", "Não bloquear safe area"],
+    "references": ["https://developer.apple.com/design/human-interface-guidelines/"]
+  },
+  "macos": {
+    "name": "macOS / AppKit + SwiftUI",
+    "principles": ["Aqua: depth, translucency, consistência", "Menu bar, toolbar, sidebar (NSOutlineView)"],
+    "navigation": ["NSSplitViewController + sidebar", "Toolbar com items", "Menus nativos na barra do sistema"],
+    "controls": ["SwiftUI/AppKit controls", "NSVisualEffectView para materials", "SF Symbols"],
+    "scroll": ["NSScrollView com elastic scrolling", "Overlay scrollbars por padrão"],
+    "density": ["Control size regular/small/mini", "Spacing 8/16/20pt"],
+    "tokens": {"accent": "#0A84FF", "surface": "#F6F6F6", "radius": 8, "font": "SF Pro"},
+    "pitfalls": ["Não esconder menu bar", "Evitar scrollbars sempre visíveis", "Respeitar dark mode"],
+    "references": ["https://developer.apple.com/macos/human-interface-guidelines/"]
+  },
+  "web": {
+    "name": "Web / Design System moderno",
+    "principles": ["Mobile-first, acessibilidade, performance percebida", "Design tokens + componentes", "Reduced motion + prefers-color-scheme"],
+    "navigation": ["Sidebar em desktop, drawer/bottom nav em mobile", "Breadcrumb em hierarquia profunda", "Command palette (Cmd/Ctrl+K)"],
+    "controls": ["Design system (Radix/shadcn/MUI/Chakra)", "Focus visível, estados de loading/erro/vazio", "Dialogs com focus trap"],
+    "scroll": ["CSS scroll-behavior: smooth com reduced-motion", "content-visibility / virtualização", "Scrollbar styling ::-webkit-scrollbar + scrollbar-color"],
+    "density": ["Spacing 4px base (4/8/12/16/24/32)", "Touch target 44px, mouse 32-40px"],
+    "tokens": {"accent": "#6366F1", "surface": "#FFFFFF", "radius": 12, "font": "Inter / system-ui"},
+    "pitfalls": ["Não usar div para botão", "Evitar animar layout properties", "Não depender só de cor para estado"],
+    "references": ["https://developer.mozilla.org/", "https://web.dev/", "https://www.w3.org/WAI/ARIA/apg/"]
+  },
+  "electron": {
+    "name": "Desktop跨平台 / Electron + Web UI",
+    "principles": ["Aparência nativa por plataforma (titleBarStyle, vibrancy)", "Web UI com semantics fortes", "Segurança: contextIsolation + CSP"],
+    "navigation": ["Sidebar custom + title bar", "Menu nativo do Electron", "Deep links"],
+    "controls": ["HTML/CSS components com foco visível", "Native menus via Menu.buildFromTemplate"],
+    "scroll": ["CSS scrollbar + overlays", "Virtualização para listas grandes", "Reduced motion"],
+    "density": ["8px grid; densidade por reset CSS"],
+    "tokens": {"accent": "#6366F1", "surface": "#FFFFFF", "radius": 10, "font": "Inter / system-ui"},
+    "pitfalls": ["Não desabilitar contextIsolation", "Evitar UI que ignora atalhos nativos", "Cuidado com memória em listas grandes"],
+    "references": ["https://www.electronjs.org/docs/latest/tutorial/design"]
+  },
+  "flutter": {
+    "name": "Flutter (Windows/Linux/Android/iOS/Web)",
+    "principles": ["Material 3 / Cupertino por plataforma", "Um código, densidade adaptativa", "Const widgets e performance"],
+    "navigation": ["NavigationBar / NavigationRail / NavigationDrawer por breakpoint", "GoRouter para rotas", "Hero transitions"],
+    "controls": ["Material 3 widgets + ThemeData", "Cupertino widgets no iOS", "CustomPainter para gráficos"],
+    "scroll": ["ListView.builder/GridView.builder", "ScrollController + ScrollPhysics", "MediaQuery.disableAnimations para reduced motion"],
+    "density": ["Material 3 density; touch target 48dp"],
+    "tokens": {"accent": "#6750A4", "surface": "#FFFBFE", "radius": 16, "font": "Roboto"},
+    "pitfalls": ["Não usar Material em iOS sem adaptação", "Evitar rebuilds caros", "Não ignorar safe area"],
+    "references": ["https://docs.flutter.dev/ui/design"]
+  }
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img" aria-label="Quatro tipos de gráfico: barras, linha, donut e dispersão">
+<defs><filter id="cs"><feDropShadow dx="0" dy="3" stdDeviation="8" flood-color="#151728" flood-opacity=".09"/></filter><linearGradient id="la" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5B5BD6" stop-opacity=".26"/><stop offset="1" stop-color="#5B5BD6" stop-opacity="0"/></linearGradient></defs>
+<style>
+.t{font:600 14px Inter,Segoe UI,system-ui,sans-serif;fill:#151728}.m{font:12px Inter,Segoe UI,system-ui,sans-serif;fill:#62677F}.s{font:11px Inter,Segoe UI,system-ui,sans-serif;fill:#62677F}
+</style>
+<rect width="1200" height="640" fill="#F5F6FA"/>
+<text x="40" y="56" class="t" font-size="24">Gráficos por intenção</text><text x="40" y="80" class="m">chart_spec escolhe o tipo e entrega a configuração</text>
+<g filter="url(#cs)">
+<rect x="40" y="110" width="540" height="230" rx="14" fill="#FFF"/><rect x="620" y="110" width="540" height="230" rx="14" fill="#FFF"/><rect x="40" y="370" width="540" height="230" rx="14" fill="#FFF"/><rect x="620" y="370" width="540" height="230" rx="14" fill="#FFF"/>
+</g>
+<text x="64" y="142" class="t">Comparação · barras</text><text x="64" y="162" class="s">magnitudes com baseline zero</text>
+<g stroke="#E3E5EF"><path d="M64 300h490"/><path d="M64 252h490"/><path d="M64 204h490"/></g>
+<rect x="90" y="236" width="52" height="64" rx="6" fill="#5B5BD6"/><rect x="170" y="212" width="52" height="88" rx="6" fill="#5B5BD6" opacity=".85"/><rect x="250" y="256" width="52" height="44" rx="6" fill="#5B5BD6" opacity=".7"/><rect x="330" y="188" width="52" height="112" rx="6" fill="#00A3A3"/><rect x="410" y="224" width="52" height="76" rx="6" fill="#F5A524"/>
+<g class="s"><text x="100" y="316">Jan</text><text x="180" y="316">Fev</text><text x="260" y="316">Mar</text><text x="340" y="316">Abr</text><text x="420" y="316">Mai</text></g>
+<text x="644" y="142" class="t">Tendência · linha e área</text><text x="644" y="162" class="s">evolução temporal contínua</text>
+<g stroke="#E3E5EF"><path d="M644 300h490"/><path d="M644 252h490"/><path d="M644 204h490"/></g>
+<path d="M660 288 L730 252 L800 264 L870 214 L940 232 L1010 184 L1100 200 L1100 300 L660 300Z" fill="url(#la)"/>
+<path d="M660 288 L730 252 L800 264 L870 214 L940 232 L1010 184 L1100 200" fill="none" stroke="#5B5BD6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1010" cy="184" r="6" fill="#5B5BD6" stroke="#FFF" stroke-width="3"/>
+<text x="64" y="402" class="t">Composição · donut (até 5 partes)</text><text x="64" y="422" class="s">total + proporção</text>
+<g transform="translate(200,510)">
+<circle r="62" fill="none" stroke="#5B5BD6" stroke-width="22" stroke-dasharray="210 390" transform="rotate(-90)"/>
+<circle r="62" fill="none" stroke="#00A3A3" stroke-width="22" stroke-dasharray="110 390" stroke-dashoffset="-210" transform="rotate(-90)"/>
+<circle r="62" fill="none" stroke="#F5A524" stroke-width="22" stroke-dasharray="70 390" stroke-dashoffset="-320" transform="rotate(-90)"/>
+<text x="-20" y="6" class="t">100%</text>
+</g>
+<g class="s"><rect x="320" y="484" width="10" height="10" rx="3" fill="#5B5BD6"/><text x="338" y="493">Produto 54%</text><rect x="320" y="512" width="10" height="10" rx="3" fill="#00A3A3"/><text x="338" y="521">Serviço 28%</text><rect x="320" y="540" width="10" height="10" rx="3" fill="#F5A524"/><text x="338" y="549">Outros 18%</text></g>
+<text x="644" y="402" class="t">Relação · dispersão</text><text x="644" y="422" class="s">correlação entre variáveis</text>
+<g stroke="#E3E5EF"><path d="M680 560h440"/><path d="M680 560V452"/></g>
+<g fill="#5B5BD6" opacity=".8"><circle cx="720" cy="540" r="6"/><circle cx="770" cy="520" r="6"/><circle cx="812" cy="530" r="6"/><circle cx="856" cy="496" r="6"/><circle cx="900" cy="500" r="6"/><circle cx="944" cy="474" r="6"/><circle cx="988" cy="482" r="6"/><circle cx="1032" cy="462" r="6"/><circle cx="1080" cy="466" r="6"/></g>
+<g fill="#00A3A3" opacity=".8"><circle cx="742" cy="552" r="5"/><circle cx="826" cy="544" r="5"/><circle cx="928" cy="520" r="5"/><circle cx="1060" cy="490" r="5"/></g>
+<g class="s"><text x="700" y="582">0</text><text x="1080" y="582">100</text><text x="644" y="456">y</text></g>
+</svg>

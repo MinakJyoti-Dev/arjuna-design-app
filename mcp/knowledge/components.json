@@ -1,0 +1,156 @@
+{
+  "button": {
+    "name": "Button / botão",
+    "anatomy": ["label", "leading/trailing icon", "container", "focus ring", "loading spinner"],
+    "variants": ["filled", "tonal", "outlined", "text", "elevated", "danger", "icon-only", "split", "toggle"],
+    "sizes": {"xs": 28, "sm": 32, "md": 40, "lg": 48, "xl": 56},
+    "states": ["rest", "hover", "focus-visible", "pressed", "loading", "disabled", "selected"],
+    "behavior": ["Enter/Space ativa", "loading mantém largura e bloqueia duplo clique", "danger pede confirmação quando destrutivo", "debounce em ações de rede"],
+    "a11y": ["role=button ou <button>", "aria-busy em loading", "aria-pressed em toggle", "label acessível em icon-only", "focus visível 2px + 2px offset"],
+    "tokens": ["--btn-bg", "--btn-fg", "--btn-border", "--btn-radius", "--btn-shadow", "--motion-fast"],
+    "do": ["Hierarquia com no máximo um filled por região", "Verbo no label (Salvar, Não, Buscar)"],
+    "dont": ["Texto genérico OK", "Muitos botões filled competindo"]
+  },
+  "menubar": {
+    "name": "Menu bar / barra de menus",
+    "anatomy": ["menu items", "accelerators", "separators", "submenus", "checkmarks", "disabled items"],
+    "variants": ["native menu bar", "in-app top menu", "toolbar dropdown", "hamburger"],
+    "behavior": ["Abrir com clique ou Alt+letra", "Navegação por setas, Enter, Esc", "Mnemônicos sublinhados", "Submenu abre com seta direita", "Itens desabilitados permanecem visíveis"],
+    "a11y": ["role=menubar/menuitem", "aria-haspopup e aria-expanded", "aria-checked em itens togglable", "focus gerenciado"],
+    "tokens": ["--menu-bg", "--menu-fg", "--menu-hover", "--menu-separator", "--menu-shadow"],
+    "do": ["Agrupar por tarefa, não por objeto", "Atalhos consistentes (Ctrl+S salvar)"],
+    "dont": ["Menus com mais de 3 níveis", "Ocultar ações destrutivas sem confirmação"]
+  },
+  "context_menu": {
+    "name": "Context menu / menu de contexto",
+    "anatomy": ["trigger", "items", "icons", "shortcuts", "separators"],
+    "behavior": ["Abre com botão direito ou long press", "Fecha com Esc/clique fora", "Posicionamento dentro do viewport", "Máximo ~12 itens"],
+    "a11y": ["Shift+F10 / ContextMenu key", "role=menu", "Primeiro item focado"],
+    "do": ["Só ações relacionadas ao alvo", "Ordenar por frequência"],
+    "dont": ["Duplicar ações da barra principal sem necessidade"]
+  },
+  "command_palette": {
+    "name": "Command palette / busca de comandos",
+    "anatomy": ["input", "result list", "groups", "shortcut hints", "empty state"],
+    "behavior": ["Ctrl/Cmd+K abre", "Fuzzy search", "Setas + Enter", "Recentes primeiro", "Esc fecha"],
+    "a11y": ["role=combobox + listbox", "aria-activedescendant", "Live region para contagem"],
+    "do": ["Indexar comandos, arquivos, navegação", "Mostrar atalho à direita"],
+    "dont": ["Resultados sem ordem", "Esconder estado vazio"]
+  },
+  "table": {
+    "name": "Table / tabela",
+    "anatomy": ["header", "rows", "cells", "sort indicators", "selection", "pagination", "empty/loading states"],
+    "variants": ["data table", "data grid editável", "compact table", "virtualized table"],
+    "behavior": ["Ordenação com indicador", "Filtros visíveis", "Seleção com checkbox", "Paginação ou virtualização acima de ~200 linhas", "Sticky header"],
+    "a11y": ["<table> com <th scope>", "aria-sort", "caption sr-only", "Navegação por teclado em grid"],
+    "tokens": ["--table-border", "--table-row-hover", "--table-header-bg", "--row-height"],
+    "do": ["Alinhar números à direita", "Truncar com ellipsis + tooltip", "Mostrar contagem de resultados"],
+    "dont": ["Tabelas para layout", "Colorir linhas só por estado"]
+  },
+  "chart": {
+    "name": "Chart / gráfico dinâmico",
+    "anatomy": ["title", "legend", "axes", "grid", "series", "tooltip", "crosshair", "annotations"],
+    "behavior": ["Animação de entrada 300-600ms", "Tooltip no hover/foco", "Legend interativa", "Zoom/pan em séries temporais", "Atualização incremental sem piscar"],
+    "a11y": ["role=img com aria-label resumindo o dado", "Tabela equivalente acessível", "Cores com padrões/textura", "Contraste em labels"],
+    "tokens": ["--chart-1..8", "--chart-grid", "--chart-axis", "--chart-tooltip-bg"],
+    "do": ["Começar com zero em barras", "Rotular eixo e unidade", "Limitar a 5-7 séries"],
+    "dont": ["Pizza com muitas fatias", "Eixo truncado sem aviso", "Arco de legenda sem contraste"]
+  },
+  "window": {
+    "name": "Window / janela",
+    "anatomy": ["title bar", "toolbar", "content", "status bar", "resize grips"],
+    "behavior": ["Min/max/close com snapping", "Modal vs modeless", "Restore geometry entre sessões", "DPI-aware"],
+    "a11y": ["Focus return ao fechar modal", "Esc fecha quando seguro", "Título descritivo"],
+    "do": ["Mica/Acrylic em Windows, vibrancy em macOS", "Tamanho mínimo razoável"],
+    "dont": ["Janela sem título", "Modal dentro de modal"]
+  },
+  "scrollbar": {
+    "name": "Scrollbar / barra de rolagem",
+    "anatomy": ["track", "thumb", "buttons (opcional)", "overlay vs persistent"],
+    "behavior": ["Thumb proporcional ao viewport", "Overlay com fade ao scroll", "Wheel/keyboard/touch", "Scroll suave com inércia", "Respeitar prefers-reduced-motion"],
+    "a11y": ["Área de clique mínima 8-12px", "Foco visível no scroll container", "Keyboard: PageUp/PageDown/Home/End"],
+    "tokens": ["--scrollbar-size", "--scrollbar-thumb", "--scrollbar-track", "--scroll-duration"],
+    "do": ["GPU-composited transform/opacity", "Virtualizar listas longas", "Mostrar indicador temporário em touch"],
+    "dont": ["Animar width/height do thumb", "Scrollbar gigante em desktop", "Prender scroll do body em modal sem restore"]
+  },
+  "sidebar": {
+    "name": "Sidebar / painel lateral",
+    "anatomy": ["brand area", "nav items", "section headers", "badges", "collapse toggle", "footer/user"],
+    "behavior": ["Colapsável com animação 200ms", "Item ativo com indicador", "Tooltips quando colapsado", "Persistir estado"],
+    "a11y": ["role=navigation", "aria-current=page", "Skip link para conteúdo"],
+    "do": ["Agrupar em seções lógicas", "Largura 240-280px expandida, 56-64px colapsada"],
+    "dont": ["Mais de ~10 itens sem agrupar", "Esconder labels sem tooltip"]
+  },
+  "dialog": {
+    "name": "Dialog / modal",
+    "anatomy": ["title", "body", "actions", "close button", "scrim"],
+    "behavior": ["Focus trap", "Esc fecha (salvo dados não salvos)", "Retornar foco ao gatilho", "Scroll lock restaurado ao fechar"],
+    "a11y": ["role=dialog aria-modal=true", "aria-labelledby", "Focus no primeiro campo"],
+    "do": ["Ações primária à direita (ou bottom em mobile)", "Confirmação para ações destrutivas"],
+    "dont": ["Modal para conteúdo longo", "Fechar ao clicar no backdrop quando há dados não salvos"]
+  },
+  "toast": {
+    "name": "Toast / notificação efêmera",
+    "anatomy": ["icon", "message", "action", "close", "progress"],
+    "behavior": ["4-6s, pausa no hover", "Undo por 8s em ações destrutivas", "Stack limitado a 3"],
+    "a11y": ["role=status / aria-live=polite", "Erro com role=alert", "Não depender só de cor"],
+    "do": ["Mensagem curta em uma linha", "Ação de desfazer quando possível"],
+    "dont": ["Toast para erro crítico persistente", "Duplicar mensagem em vários canais"]
+  },
+  "form": {
+    "name": "Form / formulário",
+    "anatomy": ["label", "input", "hint", "error", "required mark", "submit"],
+    "behavior": ["Validação on-blur + on-submit", "Inline errors próximos ao campo", "Autocomplete", "Progresso em multi-step"],
+    "a11y": ["label associado", "aria-invalid + aria-describedby", "Erro anunciado em live region"],
+    "do": ["Labels acima do campo", "Mostrar requisitos antes do erro"],
+    "dont": ["Placeholder como único label", "Mudar máscara enquanto digita"]
+  },
+  "tabs": {
+    "name": "Tabs / abas",
+    "anatomy": ["tab list", "tab panels", "indicator", "overflow"],
+    "behavior": ["Setas navegam; Home/End", "Lazy mount de painéis", "Indicador animado com transform"],
+    "a11y": ["role=tablist/tab/tabpanel", "aria-selected", "tabindex roving"],
+    "do": ["Rótulos curtos", "Manter estado ao trocar"],
+    "dont": ["Muitas abas sem overflow", "Aninhar tab inside tab"]
+  },
+  "toolbar": {
+    "name": "Toolbar / barra de ferramentas",
+    "anatomy": ["icon buttons", "groups", "separators", "dropdowns", "overflow menu"],
+    "behavior": ["Tooltips com atalho", "Atalhos de teclado", "Collapse em breakpoints", "Toggle states"],
+    "a11y": ["role=toolbar", "aria-pressed em toggles"],
+    "do": ["Agrupar por função", "Priorizar 5-7 ações"],
+    "dont": [" Ícones sem tooltip", "Toolbar com texto longo"]
+  },
+  "card": {
+    "name": "Card / cartão",
+    "anatomy": ["media", "title", "subtitle", "body", "actions", "footer"],
+    "behavior": ["Hover elevado sutil", "Clicável inteiro quando navega", "Bento grid para variedade"],
+    "a11y": ["Heading semântico", "Link com nome acessível"],
+    "do": ["Consistência de padding 16/20/24", "Imagens com aspect ratio estável"],
+    "dont": ["Card com muitas ações competindo", "Sombra excessiva"]
+  },
+  "list": {
+    "name": "List / lista",
+    "anatomy": ["row", "leading avatar/icon", "title", "subtitle", "trailing meta/action", "divider"],
+    "behavior": ["Swipe actions em mobile", "Seleção múltipla", "Virtualização", "Skeleton while loading"],
+    "a11y": ["role=list/listitem", "aria-selected", "Keyboard selection"],
+    "do": ["Altura de linha consistente", "Ações no trailing"],
+    "dont": ["Divisor em cada linha em lista densa", "Toque menor que 44px"]
+  },
+  "navigation_drawer": {
+    "name": "Navigation drawer / gaveta",
+    "anatomy": ["scrim", "panel", "header", "items", "footer"],
+    "behavior": ["Abre com gesto ou botão", "Fecha com Esc/swipe", "Focus trap", "Persistent em desktop"],
+    "a11y": ["role=dialog quando modal", "aria-expanded no gatilho"],
+    "do": ["Largura 280-320px", "Highlight do item atual"],
+    "dont": ["Drawer com mais de 2 níveis", "Sem scrim em mobile"]
+  },
+  "onboarding": {
+    "name": "Onboarding / primeiros passos",
+    "anatomy": ["progress", "illustration", "headline", "body", "primary/secondary action", "skip"],
+    "behavior": ["3-5 passos", "Retomável", "Pular sempre disponível", "Dica contextual depois"],
+    "a11y": ["Headline semântico", "Foco no passo atual", "Não exigir animação"],
+    "do": ["Mostrar valor antes de pedir dados", "Permitir voltar"],
+    "dont": ["Tour longo obrigatório", "Pedir permissões logo no início"]
+  }
+}
